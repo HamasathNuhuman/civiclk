@@ -1,0 +1,39 @@
+[
+  {
+    "rule_id": "ER-001",
+    "source_fingerprint": "dec3fb72ee8c4c341e207aee5c475eceb9c070ead7eeb0074a4f549b869a4599",
+    "checks": [
+      {"question_id": "Q-001", "operator": "age_at_least", "value": 17}
+    ]
+  },
+  {
+    "rule_id": "ER-002",
+    "source_fingerprint": "818658b17f615c50b8c90cf2589410d64542fea8b14bef7f6cb402aaf0c9daca",
+    "checks": [
+      {"question_id": "Q-003", "operator": "equals", "value": "Yes"}
+    ]
+  },
+  {
+    "rule_id": "ER-003",
+    "source_fingerprint": "9af37c816d67625fb66c63ad55ede2e2ffa7a468305a659d9308c4fa3ada9f11",
+    "checks": [
+      {"question_id": "Q-001", "operator": "age_at_least", "value": 18},
+      {"question_id": "Q-004", "operator": "equals", "value": "Yes"},
+      {"question_id": "Q-005", "operator": "months_elapsed", "value": 3}
+    ]
+  },
+  {
+    "rule_id": "ER-007",
+    "source_fingerprint": "3e4f046fc00af6cf02f195653cf4088e56146e92138e8bc82b75de0407a916fc",
+    "checks": [
+      {"question_id": "Q-012", "operator": "equals", "value": "Yes"}
+    ]
+  },
+  {
+    "rule_id": "ER-015",
+    "source_fingerprint": "1c7af5a2807d1bd40a94a19705757d900445ce029d442d44134bcaccc5a6860e",
+    "checks": [
+      {"question_id": "Q-035", "operator": "age_under", "value": 16}
+    ]
+  }
+]
